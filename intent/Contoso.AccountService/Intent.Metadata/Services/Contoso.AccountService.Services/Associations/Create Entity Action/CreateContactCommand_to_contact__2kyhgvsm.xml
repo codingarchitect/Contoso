@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<association id="b72f5125-0b21-4567-b4f5-29d46d810f66">
+  <sourceEnd id="87381877-d011-48e1-a0bf-cb993c26e38b" type="Create Entity Action Source End" typeId="a3e7c59e-b0a1-47e1-ba29-66f2c7047b0a">
+    <display>created by : Contacts.CreateContactCommand</display>
+    <order>0</order>
+    <typeReference id="451abbce-f85e-4058-8e27-66c95760c936">
+      <typeId>5b3ce0fb-b6b7-4c8f-9f18-be04b5de9e4e</typeId>
+      <isNavigable>false</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Services</typePackageName>
+      <typePackageId>30ec8e33-74ca-4663-881e-ad7d1ce10bed</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </sourceEnd>
+  <targetEnd id="b72f5125-0b21-4567-b4f5-29d46d810f66" type="Create Entity Action Target End" typeId="328f54e5-7bad-4b5f-90ca-03ce3105d016">
+    <name>contact</name>
+    <display>[create] contact: Contact</display>
+    <order>7</order>
+    <traits>
+      <trait id="d00a2ab0-9a23-4192-b8bb-166798fc7dba" name="[Processing Action]" />
+    </traits>
+    <typeReference id="43ad8ac1-5a51-42cb-9b4b-5e99b1a23299">
+      <typeId>2175e8cf-f81b-41a0-b310-9c47f9d4d58c</typeId>
+      <isNavigable>true</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Domain</typePackageName>
+      <typePackageId>a41189fa-1eed-4c51-bf98-16e5fc049504</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <mappings>
+      <mapping type="Create Entity Mapping" typeId="5f172141-fdba-426b-980e-163e782ff53e">
+        <source applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="81104ae6-2bc5-4bae-b05a-f987b0372d81" elementId="5b3ce0fb-b6b7-4c8f-9f18-be04b5de9e4e" location="[Contoso.AccountService].[Services].[CreateContactCommand]" />
+        <target applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="6ab29b31-27af-4f56-a67c-986d82097d63" elementId="2175e8cf-f81b-41a0-b310-9c47f9d4d58c" location="[Contoso.AccountService].[Services].[Contact]" />
+        <mappedEnds>
+          <mappedEnd>
+            <expression>{CreateContactCommand}</expression>
+            <path>
+              <target id="2175e8cf-f81b-41a0-b310-9c47f9d4d58c" name="Contact" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+            </path>
+            <sources>
+              <source identifier="CreateContactCommand" mappingType="Invocation Mapping" mappingTypeId="47dc4a51-30a3-4ee8-8c7d-25a35bb965b9">
+                <path>
+                  <target id="5b3ce0fb-b6b7-4c8f-9f18-be04b5de9e4e" name="CreateContactCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{Type}</expression>
+            <path>
+              <target id="2175e8cf-f81b-41a0-b310-9c47f9d4d58c" name="Contact" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="2aa158bc-0a1c-4aa1-b674-180131fc3c48" name="Type" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Type" mappingType="Data Mapping" mappingTypeId="50dccfb2-bd24-4135-adf6-ed31f28f8fe0">
+                <path>
+                  <target id="5b3ce0fb-b6b7-4c8f-9f18-be04b5de9e4e" name="CreateContactCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="ddca1bc8-7dcc-4359-be77-61b293180f12" name="Type" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{Status}</expression>
+            <path>
+              <target id="2175e8cf-f81b-41a0-b310-9c47f9d4d58c" name="Contact" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="609bb3d3-0c91-446d-a7e0-0bf44ee095df" name="Status" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Status" mappingType="Data Mapping" mappingTypeId="50dccfb2-bd24-4135-adf6-ed31f28f8fe0">
+                <path>
+                  <target id="5b3ce0fb-b6b7-4c8f-9f18-be04b5de9e4e" name="CreateContactCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="59d488c1-83d9-4e67-a50e-d6de526e869e" name="Status" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{Title}</expression>
+            <path>
+              <target id="2175e8cf-f81b-41a0-b310-9c47f9d4d58c" name="Contact" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="a16b2557-e8f6-4b86-b691-c187af28b406" name="Title" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Title" mappingType="Data Mapping" mappingTypeId="50dccfb2-bd24-4135-adf6-ed31f28f8fe0">
+                <path>
+                  <target id="5b3ce0fb-b6b7-4c8f-9f18-be04b5de9e4e" name="CreateContactCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="7c4473c4-a132-40f2-a29e-5a407b36d781" name="Title" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{Role}</expression>
+            <path>
+              <target id="2175e8cf-f81b-41a0-b310-9c47f9d4d58c" name="Contact" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="96946909-7864-42de-9514-b1bf1a4e9f06" name="Role" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Role" mappingType="Data Mapping" mappingTypeId="50dccfb2-bd24-4135-adf6-ed31f28f8fe0">
+                <path>
+                  <target id="5b3ce0fb-b6b7-4c8f-9f18-be04b5de9e4e" name="CreateContactCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="3286d5cc-b482-4d03-8eb1-ee4a945a71ce" name="Role" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{FirstName}</expression>
+            <path>
+              <target id="2175e8cf-f81b-41a0-b310-9c47f9d4d58c" name="Contact" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="99bd7bff-c7b7-4ded-97c5-99678d721569" name="FirstName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="FirstName" mappingType="Data Mapping" mappingTypeId="50dccfb2-bd24-4135-adf6-ed31f28f8fe0">
+                <path>
+                  <target id="5b3ce0fb-b6b7-4c8f-9f18-be04b5de9e4e" name="CreateContactCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="6e5ec5d0-c634-4803-a407-d4c745140d33" name="FirstName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{LastName}</expression>
+            <path>
+              <target id="2175e8cf-f81b-41a0-b310-9c47f9d4d58c" name="Contact" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="a0906283-cb21-455d-9405-e13591bcc397" name="LastName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="LastName" mappingType="Data Mapping" mappingTypeId="50dccfb2-bd24-4135-adf6-ed31f28f8fe0">
+                <path>
+                  <target id="5b3ce0fb-b6b7-4c8f-9f18-be04b5de9e4e" name="CreateContactCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="a25343b4-fbc5-4481-9585-9f6471d874dc" name="LastName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{DisplayName}</expression>
+            <path>
+              <target id="2175e8cf-f81b-41a0-b310-9c47f9d4d58c" name="Contact" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="6d8bd053-1516-4390-b96c-89c165dd0511" name="DisplayName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="DisplayName" mappingType="Data Mapping" mappingTypeId="50dccfb2-bd24-4135-adf6-ed31f28f8fe0">
+                <path>
+                  <target id="5b3ce0fb-b6b7-4c8f-9f18-be04b5de9e4e" name="CreateContactCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="c6a561a7-6917-48b9-8cac-61708c2ac285" name="DisplayName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+        </mappedEnds>
+      </mapping>
+    </mappings>
+    <metadata />
+    <childElements />
+  </targetEnd>
+  <associationType>Create Entity Action</associationType>
+  <associationTypeId>7a3f0474-3cf8-4249-baac-8c07c49465e0</associationTypeId>
+  <stereotypes />
+</association>

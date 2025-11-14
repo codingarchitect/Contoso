@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<association id="406e2cdf-9310-4ad9-a244-f6fa79db3db8">
+  <sourceEnd id="c6553618-1ae6-40dd-903f-b0805873d73d" type="Association Source End" typeId="8d9d2e5b-bd55-4f36-9ae4-2b9e84fd4e58">
+    <name>Customer</name>
+    <display>Customer: Customer?</display>
+    <order>0</order>
+    <typeReference id="632ca95a-31fa-47b9-b71a-367ea3ab751a">
+      <typeId>07dade1d-8a2c-497d-91b4-b985594dad6c</typeId>
+      <isNavigable>false</isNavigable>
+      <isNullable>true</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Domain</typePackageName>
+      <typePackageId>a41189fa-1eed-4c51-bf98-16e5fc049504</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </sourceEnd>
+  <targetEnd id="406e2cdf-9310-4ad9-a244-f6fa79db3db8" type="Association Target End" typeId="0a66489f-30aa-417b-a75d-b945863366fd">
+    <name>AlternateContact</name>
+    <display>AlternateContact: Contact?</display>
+    <order>7</order>
+    <typeReference id="972f93da-51de-43ad-841c-06ce6709e7cd">
+      <typeId>2175e8cf-f81b-41a0-b310-9c47f9d4d58c</typeId>
+      <isNavigable>true</isNavigable>
+      <isNullable>true</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Domain</typePackageName>
+      <typePackageId>a41189fa-1eed-4c51-bf98-16e5fc049504</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </targetEnd>
+  <associationType>Association</associationType>
+  <associationTypeId>eaf9ed4e-0b61-4ac1-ba88-09f912c12087</associationTypeId>
+  <stereotypes />
+</association>

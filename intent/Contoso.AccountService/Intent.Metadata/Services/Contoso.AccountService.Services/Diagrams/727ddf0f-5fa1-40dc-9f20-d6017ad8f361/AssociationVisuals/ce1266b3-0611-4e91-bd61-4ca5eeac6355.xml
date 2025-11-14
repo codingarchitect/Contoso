@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<associationVisual id="ce1266b3-0611-4e91-bd61-4ca5eeac6355" zIndex="0">
+  <sourceId>da6b0c24-bda0-411b-afcc-818e89f331d4</sourceId>
+  <targetId>07dade1d-8a2c-497d-91b4-b985594dad6c</targetId>
+  <targetPrefPoint x="100" y="30" />
+  <fixedPoints />
+</associationVisual>

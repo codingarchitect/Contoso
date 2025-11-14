@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<association id="84242b51-f809-4439-83fc-e691de03b49b">
+  <sourceEnd id="fea752a4-942b-4aa6-ae20-0188bfa0c862" type="Delete Entity Action Source End" typeId="8c2d9fed-bd14-44b2-9f98-8a801aaf157e">
+    <display>deleted by : Suppliers.DeleteSupplierCommand</display>
+    <order>0</order>
+    <typeReference id="36deff9c-c87a-4f0e-896a-a462893e15cc">
+      <typeId>e3080141-5177-43cc-a8e6-4c9dd056bb21</typeId>
+      <isNavigable>false</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Services</typePackageName>
+      <typePackageId>30ec8e33-74ca-4663-881e-ad7d1ce10bed</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </sourceEnd>
+  <targetEnd id="84242b51-f809-4439-83fc-e691de03b49b" type="Delete Entity Action Target End" typeId="4a04cfc2-5841-438c-9c16-fb58b784b365">
+    <name>supplier</name>
+    <display>[delete] supplier: Supplier</display>
+    <order>1</order>
+    <traits>
+      <trait id="d00a2ab0-9a23-4192-b8bb-166798fc7dba" name="[Processing Action]" />
+    </traits>
+    <typeReference id="e2b40f74-df5f-4fa2-83b5-9d7b79f6b4a0">
+      <typeId>4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3</typeId>
+      <isNavigable>true</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Domain</typePackageName>
+      <typePackageId>a41189fa-1eed-4c51-bf98-16e5fc049504</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <mappings>
+      <mapping type="Query Entity Mapping" typeId="25f25af9-c38b-4053-9474-b0fabe9d7ea7">
+        <source applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="81104ae6-2bc5-4bae-b05a-f987b0372d81" elementId="e3080141-5177-43cc-a8e6-4c9dd056bb21" location="[Contoso.AccountService].[Services].[DeleteSupplierCommand]" />
+        <target applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="6ab29b31-27af-4f56-a67c-986d82097d63" elementId="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" location="[Contoso.AccountService].[Services].[Supplier]" />
+        <mappedEnds>
+          <mappedEnd>
+            <expression>{Id}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="cdac71c6-ed05-4f12-84fa-53226596dedf" name="Id" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Id" mappingType="Filter Mapping" mappingTypeId="01d09a7f-0e7c-4670-b7bc-395d7e893ef2">
+                <path>
+                  <target id="e3080141-5177-43cc-a8e6-4c9dd056bb21" name="DeleteSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="74156b4c-1c22-4579-96cd-85484e4fad93" name="Id" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+        </mappedEnds>
+      </mapping>
+    </mappings>
+    <metadata />
+    <childElements />
+  </targetEnd>
+  <associationType>Delete Entity Action</associationType>
+  <associationTypeId>bfc823fb-60ab-451d-ba62-12671fe7e28e</associationTypeId>
+  <stereotypes />
+</association>

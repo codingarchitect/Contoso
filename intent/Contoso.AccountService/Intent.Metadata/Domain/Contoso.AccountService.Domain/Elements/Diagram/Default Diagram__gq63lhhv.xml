@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="bdb4edd4-a8a8-46ec-a6a2-0fe48d5d1b46" type="Diagram" typeId="4d66fecd-e9b8-436f-aa50-c59040ad0879">
+  <name>Default Diagram</name>
+  <display>Default Diagram</display>
+  <externalReference>1b7fb00b-5ce4-45b8-876c-8f0f1874fdbb</externalReference>
+  <isAbstract>false</isAbstract>
+  <genericTypes />
+  <isMapped>false</isMapped>
+  <parentFolderId>a41189fa-1eed-4c51-bf98-16e5fc049504</parentFolderId>
+  <packageId>a41189fa-1eed-4c51-bf98-16e5fc049504</packageId>
+  <packageName>Contoso.AccountService.Domain</packageName>
+  <diagram>
+    <targetPackageId>a41189fa-1eed-4c51-bf98-16e5fc049504</targetPackageId>
+  </diagram>
+  <stereotypes />
+  <metadata />
+  <childElements />
+</class>

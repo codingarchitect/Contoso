@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<association id="f020664a-4574-4ac4-bcad-c5448d1b86df">
+  <sourceEnd id="fb1571e8-c623-4cce-bc27-b496a39ca04e" type="Delete Entity Action Source End" typeId="8c2d9fed-bd14-44b2-9f98-8a801aaf157e">
+    <display>deleted by : Customers.DeleteCustomerCommand</display>
+    <order>0</order>
+    <typeReference id="0b51b838-2553-4329-92d5-3f85f41e9a7b">
+      <typeId>538ea11d-f567-481d-9e38-1cb7bfe45b8f</typeId>
+      <isNavigable>false</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Services</typePackageName>
+      <typePackageId>30ec8e33-74ca-4663-881e-ad7d1ce10bed</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </sourceEnd>
+  <targetEnd id="f020664a-4574-4ac4-bcad-c5448d1b86df" type="Delete Entity Action Target End" typeId="4a04cfc2-5841-438c-9c16-fb58b784b365">
+    <name>customer</name>
+    <display>[delete] customer: Customer</display>
+    <order>1</order>
+    <traits>
+      <trait id="d00a2ab0-9a23-4192-b8bb-166798fc7dba" name="[Processing Action]" />
+    </traits>
+    <typeReference id="378b9518-107d-4073-9229-ee0347fa1b31">
+      <typeId>07dade1d-8a2c-497d-91b4-b985594dad6c</typeId>
+      <isNavigable>true</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Domain</typePackageName>
+      <typePackageId>a41189fa-1eed-4c51-bf98-16e5fc049504</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <mappings>
+      <mapping type="Query Entity Mapping" typeId="25f25af9-c38b-4053-9474-b0fabe9d7ea7">
+        <source applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="81104ae6-2bc5-4bae-b05a-f987b0372d81" elementId="538ea11d-f567-481d-9e38-1cb7bfe45b8f" location="[Contoso.AccountService].[Services].[DeleteCustomerCommand]" />
+        <target applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="6ab29b31-27af-4f56-a67c-986d82097d63" elementId="07dade1d-8a2c-497d-91b4-b985594dad6c" location="[Contoso.AccountService].[Services].[Customer]" />
+        <mappedEnds>
+          <mappedEnd>
+            <expression>{Id}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="92ecf6ce-a490-4282-ba34-b461c29f1a1a" name="Id" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Id" mappingType="Filter Mapping" mappingTypeId="01d09a7f-0e7c-4670-b7bc-395d7e893ef2">
+                <path>
+                  <target id="538ea11d-f567-481d-9e38-1cb7bfe45b8f" name="DeleteCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="27a29c47-3f2f-4788-b240-66e15146855c" name="Id" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+        </mappedEnds>
+      </mapping>
+    </mappings>
+    <metadata />
+    <childElements />
+  </targetEnd>
+  <associationType>Delete Entity Action</associationType>
+  <associationTypeId>bfc823fb-60ab-451d-ba62-12671fe7e28e</associationTypeId>
+  <stereotypes />
+</association>

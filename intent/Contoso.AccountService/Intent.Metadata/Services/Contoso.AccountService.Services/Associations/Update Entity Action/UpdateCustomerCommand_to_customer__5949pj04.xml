@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="utf-8"?>
+<association id="3f839c4c-7ae9-4a47-97b6-c26ad7e35bf9">
+  <sourceEnd id="eef2f447-109e-417d-a602-0376289f6462" type="Update Entity Action Source End" typeId="6bc95978-6def-4d0c-a4f5-25bdeda8a9f6">
+    <display>updated by : Customers.UpdateCustomerCommand</display>
+    <order>0</order>
+    <typeReference id="2325b595-c33a-4cf4-ae68-e499855b6b6e">
+      <typeId>c99e20ce-8d02-4aa0-8d5f-0e5378e53e82</typeId>
+      <isNavigable>false</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Services</typePackageName>
+      <typePackageId>30ec8e33-74ca-4663-881e-ad7d1ce10bed</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </sourceEnd>
+  <targetEnd id="3f839c4c-7ae9-4a47-97b6-c26ad7e35bf9" type="Update Entity Action Target End" typeId="516069f6-09cc-4de8-8e31-3c71ca823452">
+    <name>customer</name>
+    <display>[update] customer: Customer</display>
+    <order>8</order>
+    <traits>
+      <trait id="d00a2ab0-9a23-4192-b8bb-166798fc7dba" name="[Processing Action]" />
+    </traits>
+    <typeReference id="0b4c7b27-5c05-49b2-9d64-ba9e9c47f81e">
+      <typeId>07dade1d-8a2c-497d-91b4-b985594dad6c</typeId>
+      <isNavigable>true</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Domain</typePackageName>
+      <typePackageId>a41189fa-1eed-4c51-bf98-16e5fc049504</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <mappings>
+      <mapping type="Query Entity Mapping" typeId="25f25af9-c38b-4053-9474-b0fabe9d7ea7">
+        <source applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="81104ae6-2bc5-4bae-b05a-f987b0372d81" elementId="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" location="[Contoso.AccountService].[Services].[UpdateCustomerCommand]" />
+        <target applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="6ab29b31-27af-4f56-a67c-986d82097d63" elementId="07dade1d-8a2c-497d-91b4-b985594dad6c" location="[Contoso.AccountService].[Services].[Customer]" />
+        <mappedEnds>
+          <mappedEnd>
+            <expression>{Id}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="92ecf6ce-a490-4282-ba34-b461c29f1a1a" name="Id" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Id" mappingType="Filter Mapping" mappingTypeId="01d09a7f-0e7c-4670-b7bc-395d7e893ef2">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="e49dcdbd-c186-4627-b738-8592091f88cc" name="Id" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+        </mappedEnds>
+      </mapping>
+      <mapping type="Update Entity Mapping" typeId="01721b1a-a85d-4320-a5cd-8bd39247196a">
+        <source applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="81104ae6-2bc5-4bae-b05a-f987b0372d81" elementId="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" location="[Contoso.AccountService].[Services].[UpdateCustomerCommand]" />
+        <target applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="6ab29b31-27af-4f56-a67c-986d82097d63" elementId="07dade1d-8a2c-497d-91b4-b985594dad6c" location="[Contoso.AccountService].[Services].[Customer]" />
+        <mappedEnds>
+          <mappedEnd>
+            <expression>{Type}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="bd98f529-6cf2-4978-94ce-5c0b828eff06" name="Type" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Type" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="ae037c60-6487-465d-abe6-a3094d1ef3b7" name="Type" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{Status}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="664b385e-807e-4c89-98cc-7904ab0ca40b" name="Status" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Status" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="84884426-8ab7-4c61-89ee-981e4c0c9f75" name="Status" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{Name}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="88a25bd2-4a07-4d5f-ad5e-b983f718a216" name="Name" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Name" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="fe13e94c-00e8-437e-a3f8-11fa9ae5b9dd" name="Name" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimaryContactId}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="5b509fa2-67d7-4b54-81c3-663ea132e7cd" name="PrimaryContactId" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimaryContactId" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="1ee691c2-f716-4064-bbed-309d0899fb16" name="PrimaryContactId" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContactId}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="b804de85-cc50-4ac5-a99d-447a68568d05" name="AlternateContactId" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContactId" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="cd3ddaed-1274-4aee-a88b-b08de43411f2" name="AlternateContactId" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.Id}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="406e2cdf-9310-4ad9-a244-f6fa79db3db8" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="d4df3f17-71f5-4469-821c-cc4aee65a3a3" name="Id" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.Id" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="9888c9d8-c2d6-4d9a-af35-b93290e3001a" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="b31b992f-48c7-40f4-b760-6f5f3ff6f847" name="Id" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.Type}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="406e2cdf-9310-4ad9-a244-f6fa79db3db8" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="2aa158bc-0a1c-4aa1-b674-180131fc3c48" name="Type" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.Type" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="9888c9d8-c2d6-4d9a-af35-b93290e3001a" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="a90ca2e0-dc03-414b-8d9d-cc71db2d73a4" name="Type" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.Status}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="406e2cdf-9310-4ad9-a244-f6fa79db3db8" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="609bb3d3-0c91-446d-a7e0-0bf44ee095df" name="Status" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.Status" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="9888c9d8-c2d6-4d9a-af35-b93290e3001a" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="d334756a-cec4-486d-bfa6-960822566e32" name="Status" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.Title}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="406e2cdf-9310-4ad9-a244-f6fa79db3db8" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="a16b2557-e8f6-4b86-b691-c187af28b406" name="Title" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.Title" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="9888c9d8-c2d6-4d9a-af35-b93290e3001a" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="0e840ead-121d-4f8d-9b8e-d066b8960f4b" name="Title" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.Role}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="406e2cdf-9310-4ad9-a244-f6fa79db3db8" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="96946909-7864-42de-9514-b1bf1a4e9f06" name="Role" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.Role" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="9888c9d8-c2d6-4d9a-af35-b93290e3001a" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="28b54b72-32ba-4bcc-b0c6-689fbe1f1a5e" name="Role" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.FirstName}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="406e2cdf-9310-4ad9-a244-f6fa79db3db8" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="99bd7bff-c7b7-4ded-97c5-99678d721569" name="FirstName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.FirstName" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="9888c9d8-c2d6-4d9a-af35-b93290e3001a" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="90dc810d-8558-4b13-9827-271a8b00c31c" name="FirstName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.LastName}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="406e2cdf-9310-4ad9-a244-f6fa79db3db8" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="a0906283-cb21-455d-9405-e13591bcc397" name="LastName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.LastName" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="9888c9d8-c2d6-4d9a-af35-b93290e3001a" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="3295f09d-5468-48a2-820c-4a94a858a7eb" name="LastName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.DisplayName}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="406e2cdf-9310-4ad9-a244-f6fa79db3db8" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="6d8bd053-1516-4390-b96c-89c165dd0511" name="DisplayName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.DisplayName" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="9888c9d8-c2d6-4d9a-af35-b93290e3001a" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="e873ede8-e62a-4199-802e-3c29d60953c1" name="DisplayName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimaryContact.Id}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="8676c55d-98c2-4dfb-9c56-2d81ac1c06b3" name="PrimaryContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="d4df3f17-71f5-4469-821c-cc4aee65a3a3" name="Id" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimaryContact.Id" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="1aa3a9ea-55d5-4e5a-9719-253421433eb1" name="PrimaryContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="b31b992f-48c7-40f4-b760-6f5f3ff6f847" name="Id" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimaryContact.Type}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="8676c55d-98c2-4dfb-9c56-2d81ac1c06b3" name="PrimaryContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="2aa158bc-0a1c-4aa1-b674-180131fc3c48" name="Type" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimaryContact.Type" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="1aa3a9ea-55d5-4e5a-9719-253421433eb1" name="PrimaryContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="a90ca2e0-dc03-414b-8d9d-cc71db2d73a4" name="Type" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimaryContact.Status}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="8676c55d-98c2-4dfb-9c56-2d81ac1c06b3" name="PrimaryContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="609bb3d3-0c91-446d-a7e0-0bf44ee095df" name="Status" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimaryContact.Status" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="1aa3a9ea-55d5-4e5a-9719-253421433eb1" name="PrimaryContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="d334756a-cec4-486d-bfa6-960822566e32" name="Status" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimaryContact.Title}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="8676c55d-98c2-4dfb-9c56-2d81ac1c06b3" name="PrimaryContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="a16b2557-e8f6-4b86-b691-c187af28b406" name="Title" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimaryContact.Title" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="1aa3a9ea-55d5-4e5a-9719-253421433eb1" name="PrimaryContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="0e840ead-121d-4f8d-9b8e-d066b8960f4b" name="Title" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimaryContact.Role}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="8676c55d-98c2-4dfb-9c56-2d81ac1c06b3" name="PrimaryContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="96946909-7864-42de-9514-b1bf1a4e9f06" name="Role" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimaryContact.Role" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="1aa3a9ea-55d5-4e5a-9719-253421433eb1" name="PrimaryContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="28b54b72-32ba-4bcc-b0c6-689fbe1f1a5e" name="Role" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimaryContact.FirstName}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="8676c55d-98c2-4dfb-9c56-2d81ac1c06b3" name="PrimaryContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="99bd7bff-c7b7-4ded-97c5-99678d721569" name="FirstName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimaryContact.FirstName" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="1aa3a9ea-55d5-4e5a-9719-253421433eb1" name="PrimaryContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="90dc810d-8558-4b13-9827-271a8b00c31c" name="FirstName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimaryContact.LastName}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="8676c55d-98c2-4dfb-9c56-2d81ac1c06b3" name="PrimaryContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="a0906283-cb21-455d-9405-e13591bcc397" name="LastName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimaryContact.LastName" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="1aa3a9ea-55d5-4e5a-9719-253421433eb1" name="PrimaryContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="3295f09d-5468-48a2-820c-4a94a858a7eb" name="LastName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimaryContact.DisplayName}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="8676c55d-98c2-4dfb-9c56-2d81ac1c06b3" name="PrimaryContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="6d8bd053-1516-4390-b96c-89c165dd0511" name="DisplayName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimaryContact.DisplayName" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="c99e20ce-8d02-4aa0-8d5f-0e5378e53e82" name="UpdateCustomerCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="1aa3a9ea-55d5-4e5a-9719-253421433eb1" name="PrimaryContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="e873ede8-e62a-4199-802e-3c29d60953c1" name="DisplayName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+        </mappedEnds>
+      </mapping>
+    </mappings>
+    <metadata />
+    <childElements />
+  </targetEnd>
+  <associationType>Update Entity Action</associationType>
+  <associationTypeId>9ea0382a-4617-412a-a8c8-af987bbce226</associationTypeId>
+  <stereotypes />
+</association>

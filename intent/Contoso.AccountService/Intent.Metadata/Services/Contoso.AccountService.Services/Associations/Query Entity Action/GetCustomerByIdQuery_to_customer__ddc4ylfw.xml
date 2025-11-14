@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<association id="ce1266b3-0611-4e91-bd61-4ca5eeac6355">
+  <sourceEnd id="b43537d7-2d2e-4b2d-bbca-1dd2ff77c9e0" type="Query Entity Action Source End" typeId="32a65f26-2555-4616-8a2c-6a90805600bb">
+    <display>: GetCustomerByIdQuery</display>
+    <order>0</order>
+    <typeReference id="337197f3-ef98-4430-94a7-bffcee04b027">
+      <typeId>da6b0c24-bda0-411b-afcc-818e89f331d4</typeId>
+      <isNavigable>false</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Services</typePackageName>
+      <typePackageId>30ec8e33-74ca-4663-881e-ad7d1ce10bed</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </sourceEnd>
+  <targetEnd id="ce1266b3-0611-4e91-bd61-4ca5eeac6355" type="Query Entity Action Target End" typeId="93ef6675-cba4-4998-adff-cb22d5343ed4">
+    <name>customer</name>
+    <display>[query] customer: Customer</display>
+    <order>1</order>
+    <traits>
+      <trait id="d00a2ab0-9a23-4192-b8bb-166798fc7dba" name="[Processing Action]" />
+    </traits>
+    <typeReference id="d455c932-35f6-4911-815a-4f9c03ff5adc">
+      <typeId>07dade1d-8a2c-497d-91b4-b985594dad6c</typeId>
+      <isNavigable>true</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Domain</typePackageName>
+      <typePackageId>a41189fa-1eed-4c51-bf98-16e5fc049504</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <mappings>
+      <mapping type="Query Entity Mapping" typeId="25f25af9-c38b-4053-9474-b0fabe9d7ea7">
+        <source applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="81104ae6-2bc5-4bae-b05a-f987b0372d81" elementId="da6b0c24-bda0-411b-afcc-818e89f331d4" location="[Contoso.AccountService].[Services].[GetCustomerByIdQuery]" />
+        <target applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="6ab29b31-27af-4f56-a67c-986d82097d63" elementId="07dade1d-8a2c-497d-91b4-b985594dad6c" location="[Contoso.AccountService].[Services].[Customer]" />
+        <mappedEnds>
+          <mappedEnd>
+            <expression>{Id}</expression>
+            <path>
+              <target id="07dade1d-8a2c-497d-91b4-b985594dad6c" name="Customer" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="92ecf6ce-a490-4282-ba34-b461c29f1a1a" name="Id" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Id" mappingType="Filter Mapping" mappingTypeId="01d09a7f-0e7c-4670-b7bc-395d7e893ef2">
+                <path>
+                  <target id="da6b0c24-bda0-411b-afcc-818e89f331d4" name="GetCustomerByIdQuery" type="element" specialization="Query" specializationId="e71b0662-e29d-4db2-868b-8a12464b25d0" />
+                  <target id="04c81b8b-a2c4-45d7-a74c-5532e2a96795" name="Id" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+        </mappedEnds>
+      </mapping>
+    </mappings>
+    <metadata />
+    <childElements />
+  </targetEnd>
+  <associationType>Query Entity Action</associationType>
+  <associationTypeId>47ab5888-a258-4bec-a9fc-a83de69eb79d</associationTypeId>
+  <stereotypes />
+</association>

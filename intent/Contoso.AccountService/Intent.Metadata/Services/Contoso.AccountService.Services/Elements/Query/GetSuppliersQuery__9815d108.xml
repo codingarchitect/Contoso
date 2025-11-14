@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="cf54f985-8cd5-4eba-89fd-bd9b6b69b7af" type="Query" typeId="e71b0662-e29d-4db2-868b-8a12464b25d0">
+  <name>GetSuppliersQuery</name>
+  <display>GetSuppliersQuery: SupplierDto[*]</display>
+  <isAbstract>false</isAbstract>
+  <genericTypes />
+  <typeReference id="d135beb1-c7fe-44c2-9523-0de7eb924e18">
+    <typeId>aadebbef-1f54-4551-8b58-2f25d0c63daf</typeId>
+    <isNavigable>true</isNavigable>
+    <isNullable>false</isNullable>
+    <isCollection>true</isCollection>
+    <isRequired>true</isRequired>
+    <typePackageName>Contoso.AccountService.Services</typePackageName>
+    <typePackageId>30ec8e33-74ca-4663-881e-ad7d1ce10bed</typePackageId>
+    <stereotypes />
+    <genericTypeParameters />
+  </typeReference>
+  <isMapped>false</isMapped>
+  <parentFolderId>766da85c-8770-4002-bd4a-f41d2c19933c</parentFolderId>
+  <packageId>30ec8e33-74ca-4663-881e-ad7d1ce10bed</packageId>
+  <packageName>Contoso.AccountService.Services</packageName>
+  <traits>
+    <trait id="9e587d4d-f317-4ab8-9bbb-9394234d2a88" name="[Allow Comment]" />
+    <trait id="0a932465-ea1f-42e7-b1eb-9f90aa8961fd" name="[Invokable]" />
+    <trait id="2b6729eb-e2ae-4b5f-86fe-4f611d1f912e" name="[Processing Handler]" />
+  </traits>
+  <stereotypes />
+  <metadata />
+  <childElements />
+</class>

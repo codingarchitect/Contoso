@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="3a386578-ff53-4f72-aa73-ffb0d74e942f" type="Query" typeId="e71b0662-e29d-4db2-868b-8a12464b25d0">
+  <name>GetContactsQuery</name>
+  <display>GetContactsQuery: ContactDto[*]</display>
+  <isAbstract>false</isAbstract>
+  <genericTypes />
+  <typeReference id="dcc1bd68-9747-4c91-bf1e-88c6202877cf">
+    <typeId>58677be5-d8f6-49bc-a0dd-34d4261df006</typeId>
+    <isNavigable>true</isNavigable>
+    <isNullable>false</isNullable>
+    <isCollection>true</isCollection>
+    <isRequired>true</isRequired>
+    <typePackageName>Contoso.AccountService.Services</typePackageName>
+    <typePackageId>30ec8e33-74ca-4663-881e-ad7d1ce10bed</typePackageId>
+    <stereotypes />
+    <genericTypeParameters />
+  </typeReference>
+  <isMapped>false</isMapped>
+  <parentFolderId>76b3643e-9bbb-4083-80fc-faf432f81ca4</parentFolderId>
+  <packageId>30ec8e33-74ca-4663-881e-ad7d1ce10bed</packageId>
+  <packageName>Contoso.AccountService.Services</packageName>
+  <traits>
+    <trait id="9e587d4d-f317-4ab8-9bbb-9394234d2a88" name="[Allow Comment]" />
+    <trait id="0a932465-ea1f-42e7-b1eb-9f90aa8961fd" name="[Invokable]" />
+    <trait id="2b6729eb-e2ae-4b5f-86fe-4f611d1f912e" name="[Processing Handler]" />
+  </traits>
+  <stereotypes />
+  <metadata />
+  <childElements />
+</class>

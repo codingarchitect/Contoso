@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<associationVisual id="b84bac59-1ca4-4456-85d1-1c95b859ff7f" zIndex="0">
+  <sourceId>4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3</sourceId>
+  <targetId>2175e8cf-f81b-41a0-b310-9c47f9d4d58c</targetId>
+  <targetPrefPoint x="160" y="180" />
+  <fixedPoints>
+    <point x="940" y="120" />
+    <point x="940" y="50" />
+  </fixedPoints>
+</associationVisual>

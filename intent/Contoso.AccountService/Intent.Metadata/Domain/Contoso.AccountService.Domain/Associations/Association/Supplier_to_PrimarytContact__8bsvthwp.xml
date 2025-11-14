@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<association id="7685cb78-7831-40ec-8f01-fdda681ef69d">
+  <sourceEnd id="34396ff0-75bc-4233-9a2e-1d49c8e51d37" type="Association Source End" typeId="8d9d2e5b-bd55-4f36-9ae4-2b9e84fd4e58">
+    <name>Supplier</name>
+    <display>Supplier: Supplier?</display>
+    <order>0</order>
+    <typeReference id="741f24fb-7418-4005-8d7e-5ea10a574240">
+      <typeId>4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3</typeId>
+      <isNavigable>false</isNavigable>
+      <isNullable>true</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Domain</typePackageName>
+      <typePackageId>a41189fa-1eed-4c51-bf98-16e5fc049504</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </sourceEnd>
+  <targetEnd id="7685cb78-7831-40ec-8f01-fdda681ef69d" type="Association Target End" typeId="0a66489f-30aa-417b-a75d-b945863366fd">
+    <name>PrimarytContact</name>
+    <display>PrimarytContact: Contact?</display>
+    <order>6</order>
+    <typeReference id="40e15a93-e218-4c0a-a900-223c4016e464">
+      <typeId>2175e8cf-f81b-41a0-b310-9c47f9d4d58c</typeId>
+      <isNavigable>true</isNavigable>
+      <isNullable>true</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Domain</typePackageName>
+      <typePackageId>a41189fa-1eed-4c51-bf98-16e5fc049504</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </targetEnd>
+  <associationType>Association</associationType>
+  <associationTypeId>eaf9ed4e-0b61-4ac1-ba88-09f912c12087</associationTypeId>
+  <stereotypes />
+</association>

@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="utf-8"?>
+<association id="58482ade-caef-4924-b29a-b06cc8ce752d">
+  <sourceEnd id="f41d187b-eb9d-48d9-8087-984170a3dd0c" type="Update Entity Action Source End" typeId="6bc95978-6def-4d0c-a4f5-25bdeda8a9f6">
+    <display>updated by : Suppliers.UpdateSupplierCommand</display>
+    <order>0</order>
+    <typeReference id="f03c44bb-7a73-46a9-8bed-7591a1495485">
+      <typeId>0f503f01-4f37-46af-9a31-b899798857d9</typeId>
+      <isNavigable>false</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Services</typePackageName>
+      <typePackageId>30ec8e33-74ca-4663-881e-ad7d1ce10bed</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </sourceEnd>
+  <targetEnd id="58482ade-caef-4924-b29a-b06cc8ce752d" type="Update Entity Action Target End" typeId="516069f6-09cc-4de8-8e31-3c71ca823452">
+    <name>supplier</name>
+    <display>[update] supplier: Supplier</display>
+    <order>8</order>
+    <traits>
+      <trait id="d00a2ab0-9a23-4192-b8bb-166798fc7dba" name="[Processing Action]" />
+    </traits>
+    <typeReference id="166b5679-c956-462b-97fb-a0527921165f">
+      <typeId>4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3</typeId>
+      <isNavigable>true</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Domain</typePackageName>
+      <typePackageId>a41189fa-1eed-4c51-bf98-16e5fc049504</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <mappings>
+      <mapping type="Query Entity Mapping" typeId="25f25af9-c38b-4053-9474-b0fabe9d7ea7">
+        <source applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="81104ae6-2bc5-4bae-b05a-f987b0372d81" elementId="0f503f01-4f37-46af-9a31-b899798857d9" location="[Contoso.AccountService].[Services].[UpdateSupplierCommand]" />
+        <target applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="6ab29b31-27af-4f56-a67c-986d82097d63" elementId="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" location="[Contoso.AccountService].[Services].[Supplier]" />
+        <mappedEnds>
+          <mappedEnd>
+            <expression>{Id}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="cdac71c6-ed05-4f12-84fa-53226596dedf" name="Id" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Id" mappingType="Filter Mapping" mappingTypeId="01d09a7f-0e7c-4670-b7bc-395d7e893ef2">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="f7ed3206-e958-48b5-8543-58c8ef59ca7c" name="Id" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+        </mappedEnds>
+      </mapping>
+      <mapping type="Update Entity Mapping" typeId="01721b1a-a85d-4320-a5cd-8bd39247196a">
+        <source applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="81104ae6-2bc5-4bae-b05a-f987b0372d81" elementId="0f503f01-4f37-46af-9a31-b899798857d9" location="[Contoso.AccountService].[Services].[UpdateSupplierCommand]" />
+        <target applicationId="0eb0f164-1e04-4fd3-9525-52270a743be3" designerId="6ab29b31-27af-4f56-a67c-986d82097d63" elementId="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" location="[Contoso.AccountService].[Services].[Supplier]" />
+        <mappedEnds>
+          <mappedEnd>
+            <expression>{Type}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="e35077a4-82e3-400e-a976-dc2f01b685b5" name="Type" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Type" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="ca4535f0-bb01-4712-bc32-1e440bf6e393" name="Type" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{Status}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="07fcd1e5-4b27-4e7c-b34f-1dc0508d93c6" name="Status" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Status" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="3c409401-8647-49bf-864f-7af4d7e0c3c2" name="Status" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{Name}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="6e8f263c-0fb1-4fcd-a285-c76fad099dc7" name="Name" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="Name" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="ba7952d7-fa7c-47e0-b149-1c519cfa7227" name="Name" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimaryContactId}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="bf619aab-14d5-427a-90c0-30048f569748" name="PrimaryContactId" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimaryContactId" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="d7b8087a-8282-4620-b77a-4b1bb9f10935" name="PrimaryContactId" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContactId}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="59f9cc8b-fa87-4741-9d2e-87b0362cf0c0" name="AlternateContactId" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContactId" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="55fc8bc3-19bb-44cf-99cf-171a7cc3e207" name="AlternateContactId" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.Id}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="b84bac59-1ca4-4456-85d1-1c95b859ff7f" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="d4df3f17-71f5-4469-821c-cc4aee65a3a3" name="Id" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.Id" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="efa7972b-a081-458d-8626-b12199fe87b4" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="85de9b6e-57ad-4f15-9206-1076521ae635" name="Id" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.Type}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="b84bac59-1ca4-4456-85d1-1c95b859ff7f" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="2aa158bc-0a1c-4aa1-b674-180131fc3c48" name="Type" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.Type" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="efa7972b-a081-458d-8626-b12199fe87b4" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="0776af56-bef6-44e9-863b-ddc6413853ec" name="Type" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.Status}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="b84bac59-1ca4-4456-85d1-1c95b859ff7f" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="609bb3d3-0c91-446d-a7e0-0bf44ee095df" name="Status" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.Status" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="efa7972b-a081-458d-8626-b12199fe87b4" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="940165af-fba7-46c0-b7cc-529a9caa79e0" name="Status" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.Title}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="b84bac59-1ca4-4456-85d1-1c95b859ff7f" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="a16b2557-e8f6-4b86-b691-c187af28b406" name="Title" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.Title" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="efa7972b-a081-458d-8626-b12199fe87b4" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="2c1d414c-2117-4de1-9396-2db07c6eb882" name="Title" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.Role}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="b84bac59-1ca4-4456-85d1-1c95b859ff7f" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="96946909-7864-42de-9514-b1bf1a4e9f06" name="Role" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.Role" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="efa7972b-a081-458d-8626-b12199fe87b4" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="dabb220b-d7bd-44e9-bf53-3ed1801d94f8" name="Role" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.FirstName}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="b84bac59-1ca4-4456-85d1-1c95b859ff7f" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="99bd7bff-c7b7-4ded-97c5-99678d721569" name="FirstName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.FirstName" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="efa7972b-a081-458d-8626-b12199fe87b4" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="73cb5b1d-15b6-43ce-af41-978bf8a2eb43" name="FirstName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.LastName}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="b84bac59-1ca4-4456-85d1-1c95b859ff7f" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="a0906283-cb21-455d-9405-e13591bcc397" name="LastName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.LastName" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="efa7972b-a081-458d-8626-b12199fe87b4" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="258c28da-b843-42fc-b1b9-2dc8c106e767" name="LastName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{AlternateContact.DisplayName}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="b84bac59-1ca4-4456-85d1-1c95b859ff7f" name="AlternateContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="6d8bd053-1516-4390-b96c-89c165dd0511" name="DisplayName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="AlternateContact.DisplayName" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="efa7972b-a081-458d-8626-b12199fe87b4" name="AlternateContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="86ef4ca0-1b20-45ff-bdcc-6dddbb49182e" name="DisplayName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimarytContact.Id}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="7685cb78-7831-40ec-8f01-fdda681ef69d" name="PrimarytContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="d4df3f17-71f5-4469-821c-cc4aee65a3a3" name="Id" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimarytContact.Id" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="d9c6e12b-24a2-4534-b713-e0ab97aed61e" name="PrimarytContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="85de9b6e-57ad-4f15-9206-1076521ae635" name="Id" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimarytContact.Type}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="7685cb78-7831-40ec-8f01-fdda681ef69d" name="PrimarytContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="2aa158bc-0a1c-4aa1-b674-180131fc3c48" name="Type" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimarytContact.Type" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="d9c6e12b-24a2-4534-b713-e0ab97aed61e" name="PrimarytContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="0776af56-bef6-44e9-863b-ddc6413853ec" name="Type" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimarytContact.Status}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="7685cb78-7831-40ec-8f01-fdda681ef69d" name="PrimarytContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="609bb3d3-0c91-446d-a7e0-0bf44ee095df" name="Status" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimarytContact.Status" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="d9c6e12b-24a2-4534-b713-e0ab97aed61e" name="PrimarytContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="940165af-fba7-46c0-b7cc-529a9caa79e0" name="Status" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimarytContact.Title}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="7685cb78-7831-40ec-8f01-fdda681ef69d" name="PrimarytContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="a16b2557-e8f6-4b86-b691-c187af28b406" name="Title" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimarytContact.Title" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="d9c6e12b-24a2-4534-b713-e0ab97aed61e" name="PrimarytContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="2c1d414c-2117-4de1-9396-2db07c6eb882" name="Title" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimarytContact.Role}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="7685cb78-7831-40ec-8f01-fdda681ef69d" name="PrimarytContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="96946909-7864-42de-9514-b1bf1a4e9f06" name="Role" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimarytContact.Role" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="d9c6e12b-24a2-4534-b713-e0ab97aed61e" name="PrimarytContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="dabb220b-d7bd-44e9-bf53-3ed1801d94f8" name="Role" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimarytContact.FirstName}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="7685cb78-7831-40ec-8f01-fdda681ef69d" name="PrimarytContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="99bd7bff-c7b7-4ded-97c5-99678d721569" name="FirstName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimarytContact.FirstName" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="d9c6e12b-24a2-4534-b713-e0ab97aed61e" name="PrimarytContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="73cb5b1d-15b6-43ce-af41-978bf8a2eb43" name="FirstName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimarytContact.LastName}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="7685cb78-7831-40ec-8f01-fdda681ef69d" name="PrimarytContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="a0906283-cb21-455d-9405-e13591bcc397" name="LastName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimarytContact.LastName" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="d9c6e12b-24a2-4534-b713-e0ab97aed61e" name="PrimarytContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="258c28da-b843-42fc-b1b9-2dc8c106e767" name="LastName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{PrimarytContact.DisplayName}</expression>
+            <path>
+              <target id="4e210bcf-cc77-4131-b05c-1c4ab5e8a2e3" name="Supplier" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="7685cb78-7831-40ec-8f01-fdda681ef69d" name="PrimarytContact" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="6d8bd053-1516-4390-b96c-89c165dd0511" name="DisplayName" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="PrimarytContact.DisplayName" mappingType="Data Mapping" mappingTypeId="ca88649b-f20b-44db-a9c0-017c26155ba8">
+                <path>
+                  <target id="0f503f01-4f37-46af-9a31-b899798857d9" name="UpdateSupplierCommand" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="d9c6e12b-24a2-4534-b713-e0ab97aed61e" name="PrimarytContact" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="86ef4ca0-1b20-45ff-bdcc-6dddbb49182e" name="DisplayName" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+        </mappedEnds>
+      </mapping>
+    </mappings>
+    <metadata />
+    <childElements />
+  </targetEnd>
+  <associationType>Update Entity Action</associationType>
+  <associationTypeId>9ea0382a-4617-412a-a8c8-af987bbce226</associationTypeId>
+  <stereotypes />
+</association>

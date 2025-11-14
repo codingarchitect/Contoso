@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="70390da6-9e4d-41a7-9ad1-387bf429cd78" type="Folder" typeId="3407a825-1331-4f3f-89a4-901903ed97ce">
+  <name>Common</name>
+  <display>Common</display>
+  <isAbstract>false</isAbstract>
+  <genericTypes />
+  <isMapped>false</isMapped>
+  <parentFolderId>fad9c94d-6cd5-42f8-8740-f230697b8d29</parentFolderId>
+  <stereotypes />
+  <metadata />
+  <childElements />
+</class>
