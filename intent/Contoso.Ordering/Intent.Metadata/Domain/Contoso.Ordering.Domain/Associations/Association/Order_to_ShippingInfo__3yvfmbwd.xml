@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<association id="d0565739-e3ca-4b64-adb9-a13f4ca94591">
+  <sourceEnd id="df6cb1a4-4b53-427b-be5d-36bb85dfff3f" type="Association Source End" typeId="8d9d2e5b-bd55-4f36-9ae4-2b9e84fd4e58">
+    <name>Order</name>
+    <display>Order: Order</display>
+    <order>0</order>
+    <typeReference id="4230906e-3739-4eff-a9e3-7bef3fdb3679">
+      <typeId>41c06eb1-16d8-4acd-872c-1e4522992c31</typeId>
+      <isNavigable>false</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.Ordering.Domain</typePackageName>
+      <typePackageId>463a421b-81d6-45d8-af67-e0aec2f9c635</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </sourceEnd>
+  <targetEnd id="d0565739-e3ca-4b64-adb9-a13f4ca94591" type="Association Target End" typeId="0a66489f-30aa-417b-a75d-b945863366fd">
+    <name>ShippingInfo</name>
+    <display>ShippingInfo: ShippingInfo</display>
+    <order>6</order>
+    <typeReference id="11212896-a6fc-4506-a14d-aba6ec6e1943">
+      <typeId>4879e1fc-f6aa-409e-9849-7a6543ead8ec</typeId>
+      <isNavigable>true</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.Ordering.Domain</typePackageName>
+      <typePackageId>463a421b-81d6-45d8-af67-e0aec2f9c635</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </targetEnd>
+  <associationType>Association</associationType>
+  <associationTypeId>eaf9ed4e-0b61-4ac1-ba88-09f912c12087</associationTypeId>
+  <stereotypes />
+</association>

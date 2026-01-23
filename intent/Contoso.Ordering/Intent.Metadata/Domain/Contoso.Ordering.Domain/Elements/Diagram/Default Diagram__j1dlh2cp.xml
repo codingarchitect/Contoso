@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="02a829e8-59b2-4879-a897-0bd485cf65a0" type="Diagram" typeId="4d66fecd-e9b8-436f-aa50-c59040ad0879">
+  <name>Default Diagram</name>
+  <display>Default Diagram</display>
+  <externalReference>1b7fb00b-5ce4-45b8-876c-8f0f1874fdbb</externalReference>
+  <isAbstract>false</isAbstract>
+  <genericTypes />
+  <isMapped>false</isMapped>
+  <parentFolderId>463a421b-81d6-45d8-af67-e0aec2f9c635</parentFolderId>
+  <packageId>463a421b-81d6-45d8-af67-e0aec2f9c635</packageId>
+  <packageName>Contoso.Ordering.Domain</packageName>
+  <diagram>
+    <targetPackageId>463a421b-81d6-45d8-af67-e0aec2f9c635</targetPackageId>
+  </diagram>
+  <stereotypes />
+  <metadata />
+  <childElements />
+</class>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="3dd0c1b3-0250-45d2-bf60-ac01cb03db9a" type="Query" typeId="e71b0662-e29d-4db2-868b-8a12464b25d0">
+  <name>EwQuery</name>
+  <display>EwQuery: int</display>
+  <isAbstract>false</isAbstract>
+  <genericTypes />
+  <typeReference id="a1a8f553-abc3-4cc7-aacc-5cc70d75da4f">
+    <typeId>fb0a362d-e9e2-40de-b6ff-5ce8167cbe74</typeId>
+    <isNavigable>true</isNavigable>
+    <isNullable>false</isNullable>
+    <isCollection>false</isCollection>
+    <isRequired>true</isRequired>
+    <typePackageName>Intent.Common.Types</typePackageName>
+    <typePackageId>870ad967-cbd4-4ea9-b86d-9c3a5d55ea67</typePackageId>
+    <stereotypes />
+    <genericTypeParameters />
+  </typeReference>
+  <isMapped>false</isMapped>
+  <parentFolderId>a938c9f9-dd42-4cf3-89ec-006a2b09beac</parentFolderId>
+  <packageId>a938c9f9-dd42-4cf3-89ec-006a2b09beac</packageId>
+  <packageName>Contoso.Ordering.Services</packageName>
+  <traits>
+    <trait id="9e587d4d-f317-4ab8-9bbb-9394234d2a88" name="[Allow Comment]" />
+    <trait id="0a932465-ea1f-42e7-b1eb-9f90aa8961fd" name="[Invokable]" />
+    <trait id="2b6729eb-e2ae-4b5f-86fe-4f611d1f912e" name="[Processing Handler]" />
+  </traits>
+  <stereotypes />
+  <metadata />
+  <childElements />
+</class>

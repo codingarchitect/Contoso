@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<association id="2262ad7f-9810-410f-b453-e16d3b97e993">
+  <sourceEnd id="c6d88337-e6aa-4340-aca0-eeb6487866ea" type="Association Source End" typeId="8d9d2e5b-bd55-4f36-9ae4-2b9e84fd4e58">
+    <name>Employees</name>
+    <display>Employees: Employee[*]</display>
+    <order>0</order>
+    <typeReference id="e978ca8b-7792-473e-8c34-f3253be837e4">
+      <typeId>40944290-071e-4ae3-8d9d-d0929a91dfaa</typeId>
+      <isNavigable>false</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>true</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Domain</typePackageName>
+      <typePackageId>a41189fa-1eed-4c51-bf98-16e5fc049504</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </sourceEnd>
+  <targetEnd id="2262ad7f-9810-410f-b453-e16d3b97e993" type="Association Target End" typeId="0a66489f-30aa-417b-a75d-b945863366fd">
+    <name>Manager</name>
+    <display>Manager: Employee?</display>
+    <order>3</order>
+    <typeReference id="291e9ea1-fffa-4d18-a7f9-3a6675e15d93">
+      <typeId>40944290-071e-4ae3-8d9d-d0929a91dfaa</typeId>
+      <isNavigable>true</isNavigable>
+      <isNullable>true</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.AccountService.Domain</typePackageName>
+      <typePackageId>a41189fa-1eed-4c51-bf98-16e5fc049504</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </targetEnd>
+  <associationType>Association</associationType>
+  <associationTypeId>eaf9ed4e-0b61-4ac1-ba88-09f912c12087</associationTypeId>
+  <stereotypes />
+</association>

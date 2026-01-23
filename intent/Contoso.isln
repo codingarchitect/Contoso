@@ -6,8 +6,9 @@
   <iconType>UrlImagePath</iconType>
   <metadataRelativePath>Intent.Metadata</metadataRelativePath>
   <modulesCacheRelativePath>.intent/modules</modulesCacheRelativePath>
-  <lastUsedApplicationTemplate id="Intent.ApplicationTemplate.AspNetCore6.0.CleanArchitecture" version="5.1.14-pre.8" />
+  <lastUsedApplicationTemplate id="Intent.ApplicationTemplate.AspNetCore6.0.CleanArchitecture" version="5.1.18" />
   <applications>
     <application id="0eb0f164-1e04-4fd3-9525-52270a743be3" name="Contoso.AccountService" relativePath="Contoso.AccountService/Contoso.AccountService.application.config" />
+    <application id="3a461836-abeb-4001-bc28-da6739fbf027" name="Contoso.Ordering" relativePath="Contoso.Ordering/Contoso.Ordering.application.config" />
   </applications>
 </solution>

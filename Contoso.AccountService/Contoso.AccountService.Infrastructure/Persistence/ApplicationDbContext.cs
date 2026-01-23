@@ -15,8 +15,11 @@ namespace Contoso.AccountService.Infrastructure.Persistence
         {
         }
 
+        public DbSet<Catgeory> Catgeories { get; set; }
+
         public DbSet<Contact> Contacts { get; set; }
         public DbSet<Customer> Customers { get; set; }
+        public DbSet<Employee> Employees { get; set; }
         public DbSet<Supplier> Suppliers { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -24,8 +27,10 @@ namespace Contoso.AccountService.Infrastructure.Persistence
             base.OnModelCreating(modelBuilder);
 
             ConfigureModel(modelBuilder);
+            modelBuilder.ApplyConfiguration(new CatgeoryConfiguration());
             modelBuilder.ApplyConfiguration(new ContactConfiguration());
             modelBuilder.ApplyConfiguration(new CustomerConfiguration());
+            modelBuilder.ApplyConfiguration(new EmployeeConfiguration());
             modelBuilder.ApplyConfiguration(new SupplierConfiguration());
         }
 

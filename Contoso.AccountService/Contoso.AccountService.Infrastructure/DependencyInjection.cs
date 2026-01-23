@@ -24,8 +24,10 @@ namespace Contoso.AccountService.Infrastructure
                 options.UseLazyLoadingProxies();
             });
             services.AddScoped<IUnitOfWork>(provider => provider.GetRequiredService<ApplicationDbContext>());
+            services.AddTransient<ICatgeoryRepository, CatgeoryRepository>();
             services.AddTransient<IContactRepository, ContactRepository>();
             services.AddTransient<ICustomerRepository, CustomerRepository>();
+            services.AddTransient<IEmployeeRepository, EmployeeRepository>();
             services.AddTransient<ISupplierRepository, SupplierRepository>();
             return services;
         }

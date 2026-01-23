@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<association id="af4355cb-ef5c-49b4-b257-21cff2fca3d0">
+  <sourceEnd id="c93bafc9-c555-4e96-83b4-a38a67ea0594" type="Create Entity Action Source End" typeId="a3e7c59e-b0a1-47e1-ba29-66f2c7047b0a">
+    <display>created by : Orders.CreateOrder</display>
+    <order>0</order>
+    <typeReference id="8284cb33-c496-4f12-bbee-da9d926d7fc5">
+      <typeId>62c700eb-04de-4d53-b501-736179de6f6e</typeId>
+      <isNavigable>false</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.Ordering.Services</typePackageName>
+      <typePackageId>a938c9f9-dd42-4cf3-89ec-006a2b09beac</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <metadata />
+    <childElements />
+  </sourceEnd>
+  <targetEnd id="af4355cb-ef5c-49b4-b257-21cff2fca3d0" type="Create Entity Action Target End" typeId="328f54e5-7bad-4b5f-90ca-03ce3105d016">
+    <name>order</name>
+    <display>[create] order: Order</display>
+    <order>5</order>
+    <traits>
+      <trait id="d00a2ab0-9a23-4192-b8bb-166798fc7dba" name="[Processing Action]" />
+    </traits>
+    <typeReference id="f9bcd526-6e6d-49bf-8780-b6144b26b479">
+      <typeId>41c06eb1-16d8-4acd-872c-1e4522992c31</typeId>
+      <isNavigable>true</isNavigable>
+      <isNullable>false</isNullable>
+      <isCollection>false</isCollection>
+      <isRequired>true</isRequired>
+      <typePackageName>Contoso.Ordering.Domain</typePackageName>
+      <typePackageId>463a421b-81d6-45d8-af67-e0aec2f9c635</typePackageId>
+      <stereotypes />
+      <genericTypeParameters />
+    </typeReference>
+    <stereotypes />
+    <mappings>
+      <mapping type="Create Entity Mapping" typeId="5f172141-fdba-426b-980e-163e782ff53e">
+        <source applicationId="3a461836-abeb-4001-bc28-da6739fbf027" designerId="81104ae6-2bc5-4bae-b05a-f987b0372d81" elementId="62c700eb-04de-4d53-b501-736179de6f6e" location="[Contoso.Ordering].[Services].[CreateOrder]" />
+        <target applicationId="3a461836-abeb-4001-bc28-da6739fbf027" designerId="6ab29b31-27af-4f56-a67c-986d82097d63" elementId="41c06eb1-16d8-4acd-872c-1e4522992c31" location="[Contoso.Ordering].[Services].[Order]" />
+        <mappedEnds>
+          <mappedEnd>
+            <expression>{CreateOrder}</expression>
+            <path>
+              <target id="41c06eb1-16d8-4acd-872c-1e4522992c31" name="Order" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+            </path>
+            <sources>
+              <source identifier="CreateOrder" mappingType="Invocation Mapping" mappingTypeId="47dc4a51-30a3-4ee8-8c7d-25a35bb965b9">
+                <path>
+                  <target id="62c700eb-04de-4d53-b501-736179de6f6e" name="CreateOrder" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{RefNo}</expression>
+            <path>
+              <target id="41c06eb1-16d8-4acd-872c-1e4522992c31" name="Order" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="02441e18-7fef-4abd-9fc2-0d7f4409f570" name="RefNo" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="RefNo" mappingType="Data Mapping" mappingTypeId="50dccfb2-bd24-4135-adf6-ed31f28f8fe0">
+                <path>
+                  <target id="62c700eb-04de-4d53-b501-736179de6f6e" name="CreateOrder" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="f7c4f8d9-a62b-4d37-9011-4df7b99f968b" name="RefNo" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{CreatedDate}</expression>
+            <path>
+              <target id="41c06eb1-16d8-4acd-872c-1e4522992c31" name="Order" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="9301f7a8-2b4e-4730-b746-848162880c16" name="CreatedDate" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="CreatedDate" mappingType="Data Mapping" mappingTypeId="50dccfb2-bd24-4135-adf6-ed31f28f8fe0">
+                <path>
+                  <target id="62c700eb-04de-4d53-b501-736179de6f6e" name="CreateOrder" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="55863f89-cffb-4f16-bfce-79fa30b7c13b" name="CreatedDate" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{TotalAmount}</expression>
+            <path>
+              <target id="41c06eb1-16d8-4acd-872c-1e4522992c31" name="Order" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="e9402383-50b2-46f8-a3bd-29ada566a458" name="TotalAmount" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="TotalAmount" mappingType="Data Mapping" mappingTypeId="50dccfb2-bd24-4135-adf6-ed31f28f8fe0">
+                <path>
+                  <target id="62c700eb-04de-4d53-b501-736179de6f6e" name="CreateOrder" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="eb1cf74a-0f30-4b3e-bd23-3c510ecda462" name="TotalAmount" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{ShippingDetails.StreetAddress}</expression>
+            <path>
+              <target id="41c06eb1-16d8-4acd-872c-1e4522992c31" name="Order" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="d0565739-e3ca-4b64-adb9-a13f4ca94591" name="ShippingInfo" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="993d61f1-f903-4748-bcd1-bb40d05c3da5" name="Street" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="ShippingDetails.StreetAddress" mappingType="Data Mapping" mappingTypeId="50dccfb2-bd24-4135-adf6-ed31f28f8fe0">
+                <path>
+                  <target id="62c700eb-04de-4d53-b501-736179de6f6e" name="CreateOrder" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="eb977a94-bbb5-4bf8-ab41-39754c2d70a6" name="ShippingDetails" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="c871d5fb-5b5c-4a37-8721-ed1979d6c6d0" name="StreetAddress" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+          <mappedEnd>
+            <expression>{ShippingDetails.City}</expression>
+            <path>
+              <target id="41c06eb1-16d8-4acd-872c-1e4522992c31" name="Order" type="element" specialization="Class" specializationId="04e12b51-ed12-42a3-9667-a6aa81bb6d10" />
+              <target id="d0565739-e3ca-4b64-adb9-a13f4ca94591" name="ShippingInfo" type="association" specialization="Association Target End" specializationId="0a66489f-30aa-417b-a75d-b945863366fd" />
+              <target id="11f15fd4-2f18-4d8b-85da-9f246b257479" name="City" type="element" specialization="Attribute" specializationId="0090fb93-483e-41af-a11d-5ad2dc796adf" />
+            </path>
+            <sources>
+              <source identifier="ShippingDetails.City" mappingType="Data Mapping" mappingTypeId="50dccfb2-bd24-4135-adf6-ed31f28f8fe0">
+                <path>
+                  <target id="62c700eb-04de-4d53-b501-736179de6f6e" name="CreateOrder" type="element" specialization="Command" specializationId="ccf14eb6-3a55-4d81-b5b9-d27311c70cb9" />
+                  <target id="eb977a94-bbb5-4bf8-ab41-39754c2d70a6" name="ShippingDetails" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                  <target id="dd03f1ed-9f52-4b89-a1f0-69c03760a5a5" name="City" type="element" specialization="DTO-Field" specializationId="7baed1fd-469b-4980-8fd9-4cefb8331eb2" />
+                </path>
+              </source>
+            </sources>
+          </mappedEnd>
+        </mappedEnds>
+      </mapping>
+    </mappings>
+    <metadata />
+    <childElements />
+  </targetEnd>
+  <associationType>Create Entity Action</associationType>
+  <associationTypeId>7a3f0474-3cf8-4249-baac-8c07c49465e0</associationTypeId>
+  <stereotypes />
+</association>

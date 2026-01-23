@@ -336,6 +336,8 @@
         <isNullable>true</isNullable>
         <isCollection>false</isCollection>
         <isRequired>true</isRequired>
+        <typePackageName>Contoso.AccountService.Services</typePackageName>
+        <typePackageId>30ec8e33-74ca-4663-881e-ad7d1ce10bed</typePackageId>
         <stereotypes />
         <genericTypeParameters />
       </typeReference>
@@ -384,6 +386,8 @@
         <isNullable>true</isNullable>
         <isCollection>false</isCollection>
         <isRequired>true</isRequired>
+        <typePackageName>Contoso.AccountService.Services</typePackageName>
+        <typePackageId>30ec8e33-74ca-4663-881e-ad7d1ce10bed</typePackageId>
         <stereotypes />
         <genericTypeParameters />
       </typeReference>
